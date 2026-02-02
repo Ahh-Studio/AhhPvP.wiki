@@ -11,8 +11,3 @@ He's the studio's creator and leader. He writes all the Java codes.
 The rp maker. 
 
 He controls all the resourcepack part of the mod. (_Everyone knows that there're 2 folders, "assets" and "data", in the src/resources folder._)
-
-## Charles
-The dp maker. 
-
-He makes the datapack part of the mod. However he's made a lot of mistakes, but we keep teaching him. 
